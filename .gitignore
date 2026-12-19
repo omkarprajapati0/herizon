@@ -11,3 +11,5 @@ __pycache__/
 .pytest_cache/
 coverage/
 backend/data/*.json
+
+mobile/.claude/

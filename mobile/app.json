@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "HERIZON",
+    "slug": "herizon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080B0A",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#080B0A",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.accidentalengineers.herizon",
+      "infoPlist": {
+        "UIBackgroundModes": ["location", "fetch"],
+        "NSLocationWhenInUseUsageDescription": "HERIZON shows your live location on the map and monitors your journey route while you travel.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Background location lets HERIZON keep monitoring your route and notify guardians if something goes wrong while your phone is locked. You can disable this at any time in Settings.",
+        "NSMotionUsageDescription": "Used to improve journey movement detection."
+      }
+    },
+    "android": {
+      "package": "app.accidentalengineers.herizon",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CALL_PHONE",
+        "VIBRATE"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "REPLACE_WITH_GOOGLE_MAPS_ANDROID_KEY"
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "HERIZON uses background location to keep monitoring your journey route and to notify your guardians if something goes wrong while your phone is locked."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "enablePlaySound": false
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseAnonKey": "",
+      "apiBaseUrl": "",
+      "aiEngineHint": "Risk scoring runs on the backend service; no direct mobile access to the AI engine.",
+      "demoMode": true
+    }
+  }
+}
